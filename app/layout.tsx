@@ -23,7 +23,13 @@ export default function RootLayout({
   };
 
   const [theme, setTheme] = useState<string>(getInitialTheme);
-  const [language, setLanguage] = useState<Language>(getInitialLanguage);
+  const [language, setLanguage] = useState<Language>('de');
+  const [languageInitialized, setLanguageInitialized] = useState(false);
+
+  useEffect(() => {
+    setLanguage(getInitialLanguage());
+    setLanguageInitialized(true);
+  }, []);
 
   useEffect(() => {
     const root = window.document.documentElement;
@@ -36,8 +42,9 @@ export default function RootLayout({
   }, [theme]);
 
   useEffect(() => {
+    if (!languageInitialized) return;
     localStorage.setItem(LANGUAGE_STORAGE_KEY, language);
-  }, [language]);
+  }, [language, languageInitialized]);
 
   const toggleTheme = () => {
     setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'));
