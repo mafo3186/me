@@ -22,55 +22,32 @@ interface Education {
 
 const experiencesDe: Experience[] = [
   {
-    title: 'AI & Development - Consultant',
+    title: 'KI & Softwareentwicklung – Consultant',
     organization: 'ProcuVia AG',
     period: 'seit 05/2026',
     description:
-      'Beratung und Entwicklung von KI-gestützten Lösungen für Kundenprojekte, einschließlich Anforderungsanalyse, Implementierung und Schulung zu KI-Technologien.',
+      'Leite fachliche Anforderungen in technische Spezifikationen über und entwickle KI-gestützte interne und kundenspezifische Software. Pflege und erweitere Unternehmenswebsites, gestalte strukturierte KI-gestützte Entwicklungsworkflows und unterstütze Kolleg*innen beim Einsatz von KI. Automatisierte wiederkehrende Deployments in einer bestehenden AWS-/Terraform-Umgebung: 10 statt 180 Minuten.',
     current: true,
   },
   {
-    title: 'Webentwicklung – Wissenschaftliche Mitarbeiterin',
-    organization: 'HS Düsseldorf',
-    period: '2024 – 2025',
+    title: 'Webentwicklung & E-Learning – Wissenschaftliche Mitarbeiterin',
+    organization: 'Hochschule Düsseldorf',
+    period: '2021 – 2025',
     description:
-      'Teamkoordination, Workshop‑Moderation, Anforderungsanalyse, Informationsarchitektur, Leitung Programmierteam und Webentwicklung zur Erstellung einer digitalen Wissensplattform für partizipative Technikentwicklung im Gesundheitsbereich.',
+      'CoCre-HIT (2024–2025): Leitung des Programmierteams sowie Konzeption und Entwicklung einer digitalen Wissensplattform; hochschulübergreifende Koordination, Workshops und Anforderungsanalyse. EILD.nrw (2021–2023): offene E-Learning-Module zu Datenbanken konzipiert, entwickelt und evaluiert; Projektarbeit mit vier Hochschulen koordiniert und die Projektwebsite erstellt.',
   },
   {
-    title: 'E‑Learning – Wissenschaftliche Mitarbeiterin',
-    organization: 'HS Düsseldorf',
-    period: '2021 – 2023',
-    description: 'Analyse, Mediendidaktik, Entwicklung und Evaluation von Lernmodulen im Fach Datenbanken.',
-  },
-  {
-    title: 'Webdesign, Webredaktion – Mitarbeiterin',
-    organization: 'IIK Düsseldorf e.V.',
-    period: '2017 – 2021',
-    description: 'Webrelaunch Projektplanung, -koordination, -umsetzung.',
-  },
-  {
-    title: 'Marketing, Grafikdesign – Assistenz/Leitung',
-    organization: 'IIK Düsseldorf e.V.',
-    period: '2015 – 2021',
-    description: 'Assistenz (2015–2021), kommissarische Leitung (2018–2020).',
-  },
-  {
-    title: 'OOP (Java) – Fachtutorin',
-    organization: 'HS Düsseldorf',
+    title: 'Fachtutorin für objektorientierte Programmierung (Java)',
+    organization: 'Hochschule Düsseldorf',
     period: '2020 – 2021',
-    description: 'Objektorientierte Programmierung in Java.',
+    description: 'Unterricht und fachliche Unterstützung für Programmieranfänger*innen.',
   },
   {
-    title: 'Assistenz / kommissarische Leitung',
+    title: 'Web, Marketing & Eventmanagement',
     organization: 'IIK Düsseldorf e.V.',
-    period: '2015 – 2021',
-    description: 'Administrative Tätigkeiten und kommissarische Leitung verschiedener Projekte.',
-  },
-  {
-    title: 'Projektleitung Eventmanagement',
-    organization: 'IIK e. V.',
-    period: '2007 – 2017',
-    description: 'Planung und Durchführung von Veranstaltungen.',
+    period: '2007 – 2021',
+    description:
+      'Webrelaunch, Webdesign und Webredaktion (2017–2021), Relaunch-Projekt geplant und koordiniert (2018–2020); Marketing und Grafikdesign (2015–2021), kommissarische Abteilungsleitung (2018–2020); Projektleitung Eventmanagement (2007–2017) mit rund 250 Veranstaltungen pro Jahr und einem Team von fünf bis zehn Tutor*innen.',
   },
   {
     title: 'Tango Argentino – Dozentin',
@@ -82,119 +59,74 @@ const experiencesDe: Experience[] = [
 
 const experiencesEn: Experience[] = [
   {
-    title: 'AI & Development - Consultant',
+    title: 'AI & Software Development Consultant',
     organization: 'ProcuVia AG',
     period: 'since 05/2026',
     description:
-      'Consulting and development of AI-powered solutions for client projects, including requirements analysis, implementation, and training in AI technologies.',
+      'Translate domain requirements into technical specifications and develop AI-powered internal and client-specific software. Maintain and extend company websites, shape structured AI-assisted development workflows, and support colleagues in using AI tools. Automated recurring deployments in an existing AWS/Terraform environment: 10 instead of 180 minutes.',
     current: true,
   },
   {
-    title: 'Web Development, Research Associate',
+    title: 'Web Development & E-Learning Research Associate',
     organization: 'Düsseldorf University of Applied Sciences',
-    period: '2024 to 2025',
+    period: '2021 to 2025',
     description:
-      'Team coordination, workshop facilitation, requirements analysis, information architecture, programming team leadership, and web development for a digital knowledge platform on participatory technology development in healthcare.',
+      'CoCre-HIT (2024–2025): led the development team and co-designed and developed a digital knowledge platform; coordinated cross-university work, workshops, and requirements analysis. EILD.nrw (2021–2023): designed, developed, and evaluated open database e-learning modules; coordinated work across four universities and built the project website.',
   },
   {
-    title: 'E‑Learning, Research Associate',
-    organization: 'Düsseldorf University of Applied Sciences',
-    period: '2021 to 2023',
-    description: 'Analysis, instructional design, development, and evaluation of learning modules in the field of databases.',
-  },
-  {
-    title: 'Web Design, Web Editing, Staff Member',
-    organization: 'IIK Düsseldorf e.V.',
-    period: '2017 to 2021',
-    description: 'Website relaunch planning, coordination, and implementation.',
-  },
-  {
-    title: 'Marketing, Graphic Design, Assistant/Lead',
-    organization: 'IIK Düsseldorf e.V.',
-    period: '2015 to 2021',
-    description: 'Assistant (2015 to 2021), acting department head (2018 to 2020).',
-  },
-  {
-    title: 'OOP (Java), Subject Tutor',
+    title: 'Academic Tutor – Object-Oriented Programming (Java)',
     organization: 'Düsseldorf University of Applied Sciences',
     period: '2020 to 2021',
-    description: 'Object-oriented programming in Java.',
+    description: 'Taught and supported students new to programming.',
   },
   {
-    title: 'Assistant / Acting Department Head',
+    title: 'Web, Marketing & Event Management',
     organization: 'IIK Düsseldorf e.V.',
-    period: '2015 to 2021',
-    description: 'Administrative work and acting leadership for various projects.',
-  },
-  {
-    title: 'Event Management Project Lead',
-    organization: 'IIK e.V.',
-    period: '2007 to 2017',
-    description: 'Planning and execution of events.',
+    period: '2007 to 2021',
+    description:
+      'Website relaunch, design, and content management (2017–2021), including planning and coordination of the 2018–2020 relaunch; marketing and graphic design (2015–2021), acting department head (2018–2020); event management project lead (2007–2017), delivering around 250 events per year and leading a team of five to ten tutors.',
   },
   {
     title: 'Tango Argentino, Instructor',
     organization: 'Freelance (including at tanzhaus nrw)',
     period: 'since 2007',
-    description: 'Teaching and leading Tango Argentino courses.',
+    description: 'Teach complex movement patterns, non-verbal communication, and improvisation to diverse groups.',
   },
 ];
 
 const educationsDe: Education[] = [
   {
-    title: 'M.Sc. Medieninformatik',
-    institution: 'HSD',
-    period: '2023 – 2026 (Abschluss 05/2026)',
-    description: 'Master of Science (M.Sc.) | Note: 1,0 (mit Auszeichnung bestanden)',
+    title: 'M.Sc. Medieninformatik (berufsbegleitend)',
+    institution: 'Hochschule Düsseldorf',
+    period: '2019 – 2026',
+    description:
+      'Abschluss Mai 2026 | Note 1,0 mit Auszeichnung | Schwerpunkte: Software Engineering und Data Science. 2019–2023: 90 ECTS im B.Sc.-Programm (Ø 1,3), anschließend Aufnahme ins M.Sc.-Programm (kein B.Sc.-Abschluss).',
     thesis: 'A Data-Driven Audio Processing Pipeline for Isolating Non-Verbal Vocalizations from In-the-Wild Recordings',
-    current: false,
-  },
-  {
-    title: 'B.Sc. Medieninformatik',
-    institution: 'HSD',
-    period: '2019 – 2023',
-    description: '90 ECTS‑Punkte (Ø = 1,3)',
   },
   {
     title: 'M.A. Linguistik, Informationswissenschaft & Modernes Japan',
-    institution: 'HHU Düsseldorf',
+    institution: 'Heinrich-Heine-Universität Düsseldorf',
     period: '2001 – 2009',
-    description: 'Magistra Artium (M.A.) | Note: 1,1 + Zusatzqualifikation Deutsch als Fremdsprache',
-  },
-  {
-    title: 'Abitur',
-    institution: 'Söderblom‑Gymnasium Espelkamp',
-    period: '2001',
-    description: 'Durchschnitt 1,9',
+    description:
+      'Note 1,1 | Schwerpunkte: Computerlinguistik, Maschinelle Übersetzung und Wissensorganisation | Zusatzqualifikation Deutsch als Fremdsprache.',
   },
 ];
 
 const educationsEn: Education[] = [
   {
-    title: 'M.Sc. Media Informatics',
-    institution: 'HSD',
-    period: '2023 to 2026 (graduated 05/2026)',
-    description: 'Master of Science (M.Sc.) | Grade: 1.0 (Graduated with distinction)',
+    title: 'MSc Media Informatics (part-time)',
+    institution: 'Düsseldorf University of Applied Sciences',
+    period: '2019 to 2026',
+    description:
+      'Graduated May 2026 | Grade 1.0 with distinction | Focus: Software Engineering and Data Science. 2019–2023: completed 90 ECTS in the BSc programme (average 1.3), then admitted to the MSc programme (no BSc degree awarded).',
     thesis: 'A Data-Driven Audio Processing Pipeline for Isolating Non-Verbal Vocalizations from In-the-Wild Recordings',
-    current: false,
   },
   {
-    title: 'B.Sc. Media Informatics',
-    institution: 'HSD',
-    period: '2019 to 2023',
-    description: '90 ECTS credits (avg. = 1.3)',
-  },
-  {
-    title: 'M.A. Linguistics, Information Science & Modern Japan',
-    institution: 'HHU Düsseldorf',
+    title: 'MA Linguistics, Information Science & Modern Japan',
+    institution: 'Heinrich Heine University Düsseldorf',
     period: '2001 to 2009',
-    description: 'Magistra Artium (M.A.) | Grade: 1.1 + additional qualification in German as a foreign language',
-  },
-  {
-    title: 'Abitur (German university entrance qualification)',
-    institution: 'Söderblom‑Gymnasium Espelkamp',
-    period: '2001',
-    description: 'Final grade 1.9',
+    description:
+      'Grade 1.1 | Focus: Computational Linguistics, Machine Translation, and Knowledge Organization | Additional qualification in teaching German as a foreign language.',
   },
 ];
 
@@ -205,44 +137,80 @@ export default function Resume() {
 
   const text = isGerman
     ? {
-      currentDate: '15.09.2026',
+      currentDate: '14.11.2026',
       title: 'Lebenslauf',
-      subtitle: 'Software- & Webentwicklerin | Data Science & AI Enthusiastin',
+      subtitle: 'KI & Softwareentwicklung – Consultant',
       updated: 'Stand',
       experience: 'Berufserfahrung',
-      education: 'Bildung',
-      skills: 'Technische Kenntnisse',
-      methods: 'Methoden & Stärken',
+      education: 'Bildungsweg',
+      skills: 'Technische Kompetenzen',
+      methods: 'Methoden',
+      privateProjects: 'Private Projekte',
       languages: 'Sprachen',
+      strengths: 'Persönliche Stärken',
       interests: 'Interessen',
       more: 'Mehr anzeigen',
       less: 'Weniger anzeigen',
-      thesis: 'Thesis',
+      thesis: 'Masterarbeit',
       downloadPdf: 'PDF herunterladen (DE)',
-      skillsList: ['Python (ML/DL)', 'Java', 'Typescript', 'Javascript', 'React/Next.js', 'HTML5', 'CSS/Tailwind', 'SQL', 'Git', 'GitHub CoPilot', 'Claude Code', 'Adobe Suite'],
-      methodsList: ['Scrum / Agile Methoden', 'Requirements Engineering', 'Workshop‑Moderation', 'Prompting', 'Kommunikativ', 'Lösungsorientiert', 'Lernfähig'],
-      languagesList: ['Deutsch (Muttersprache)', 'Englisch (C1)', 'Französisch (B2)', 'Spanisch (A2)'],
-      interestsList: ['Reisen', 'Tanzen', 'Singen', 'KI: Machine/Deep Learning', 'Sinnvolle Digitalisierung'],
+      skillsList: [
+        'Python', 'TypeScript', 'JavaScript', 'Java', 'React / Next.js', 'React Native', 'Node.js (Tooling)',
+        'HTML5', 'CSS / Tailwind', 'SQL', 'Git', 'CI/CD', 'Claude Code', 'Codex', 'GitHub Copilot',
+        'ChatGPT', 'Claude', 'Prompt Engineering', 'ML/DL', 'Audio Processing', 'ASR', 'VAD',
+        'Source Separation', 'NLP', 'Adobe Suite',
+      ],
+      methodsList: [
+        'Requirements Engineering', 'Scrum / Agile', 'Workshop-Moderation', 'Mediendidaktik',
+        'Informationsarchitektur', 'UX/UI', 'Prototyping', 'KI-Enablement',
+      ],
+      privateProjectsList: [
+        'Ehrenamtliche Pflege der Website des Hochschulchors (TYPO3)',
+        'Websites für Freund*innen (React, TypeScript, JavaScript, HTML, CSS)',
+      ],
+      languagesList: [
+        'Deutsch – Muttersprache', 'Englisch – C1 (GER)', 'Französisch – B2 (GER)',
+        'Spanisch – A2 (GER)', 'Zusatzqualifikation Deutsch als Fremdsprache',
+      ],
+      strengthsList: ['Kommunikativ', 'Lösungsorientiert', 'Lernfähig'],
+      interestsList: ['KI & sinnvolle Digitalisierung', 'Tango Argentino', 'Singen', 'Reisen'],
     }
     : {
-      currentDate: '09/15/2026',
+      currentDate: '14 November 2026',
       title: 'Resume',
-      subtitle: 'Software & Web Developer | Data Science & AI Enthusiast',
+      subtitle: 'AI & Software Development Consultant',
       updated: 'Updated',
       experience: 'Professional Experience',
       education: 'Education',
-      skills: 'Technical Skills',
-      methods: 'Methods & Strengths',
+      skills: 'Technical competencies',
+      methods: 'Methods',
+      privateProjects: 'Private projects',
       languages: 'Languages',
+      strengths: 'Personal strengths',
       interests: 'Interests',
       more: 'Show more',
       less: 'Show less',
-      thesis: 'Thesis',
+      thesis: 'Master’s thesis',
       downloadPdf: 'Download PDF (EN)',
-      skillsList: ['Python (ML/DL)', 'Java', 'TypeScript', 'JavaScript', 'React/Next.js', 'HTML5', 'CSS/Tailwind', 'SQL', 'Git', 'GitHub Copilot', 'Claude Code', 'Adobe Suite'],
-      methodsList: ['Scrum / Agile methods', 'Requirements engineering', 'Workshop facilitation', 'Prompting', 'Communicative', 'Solution-oriented', 'Fast learner'],
-      languagesList: ['German (native)', 'English (C1)', 'French (B2)', 'Spanish (A2)'],
-      interestsList: ['Traveling', 'Dancing', 'Singing', 'AI: machine/deep learning', 'Meaningful digitalization'],
+      skillsList: [
+        'Python', 'TypeScript', 'JavaScript', 'Java', 'React / Next.js', 'React Native', 'Node.js (tooling)',
+        'HTML5', 'CSS / Tailwind', 'SQL', 'Git', 'CI/CD', 'Claude Code', 'Codex', 'GitHub Copilot',
+        'ChatGPT', 'Claude', 'Prompt engineering', 'ML/DL', 'Audio processing', 'ASR', 'VAD',
+        'Source separation', 'NLP', 'Adobe Suite',
+      ],
+      methodsList: [
+        'Requirements engineering', 'Scrum / agile methods', 'Workshop facilitation',
+        'Instructional design', 'Information architecture', 'UX/UI', 'Prototyping', 'AI enablement',
+      ],
+      privateProjectsList: [
+        'Volunteer maintenance of the university choir website (TYPO3)',
+        'Websites for friends (React, TypeScript, JavaScript, HTML, CSS)',
+      ],
+      languagesList: [
+        'German – native', 'English – C1 (CEFR)', 'French – B2 (CEFR)', 'Spanish – A2 (CEFR)',
+        'Additional qualification in teaching German as a foreign language',
+      ],
+      strengthsList: ['Strong communication skills', 'Solution-focused', 'Quick to learn'],
+      interestsList: ['AI and purposeful digitalisation', 'Tango Argentino', 'Singing', 'Travel'],
     };
 
   const experiences = isGerman ? experiencesDe : experiencesEn;
@@ -281,6 +249,8 @@ export default function Resume() {
               {experiences.length > 4 && (
                 <div className="mt-4 text-center">
                   <button
+                    type="button"
+                    aria-expanded={showMoreExp}
                     onClick={() => setShowMoreExp(!showMoreExp)}
                     className="inline-block px-4 py-2 text-sm font-medium text-indigo-600 dark:text-indigo-400 border border-indigo-600 dark:border-indigo-400 rounded-md hover:bg-indigo-600 hover:text-white dark:hover:bg-indigo-500 transition-colors"
                   >
@@ -343,6 +313,15 @@ export default function Resume() {
             </div>
             <hr className="border-t border-gray-200 dark:border-gray-700" />
             <div>
+              <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">{text.privateProjects}</h3>
+              <ul className="list-disc space-y-2 pl-5 text-sm text-gray-700 dark:text-gray-300">
+                {text.privateProjectsList.map((project) => (
+                  <li key={project}>{project}</li>
+                ))}
+              </ul>
+            </div>
+            <hr className="border-t border-gray-200 dark:border-gray-700" />
+            <div>
               <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">{text.languages}</h3>
               <div className="flex flex-wrap gap-3">
                 {text.languagesList.map((lang) => (
@@ -351,6 +330,20 @@ export default function Resume() {
                     className="inline-block bg-indigo-100 dark:bg-indigo-800 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full text-sm font-medium"
                   >
                     {lang}
+                  </span>
+                ))}
+              </div>
+            </div>
+            <hr className="border-t border-gray-200 dark:border-gray-700" />
+            <div>
+              <h3 className="text-xl font-semibold mb-4 text-gray-900 dark:text-white">{text.strengths}</h3>
+              <div className="flex flex-wrap gap-3">
+                {text.strengthsList.map((strength) => (
+                  <span
+                    key={strength}
+                    className="inline-block bg-indigo-100 dark:bg-indigo-800 text-indigo-700 dark:text-indigo-200 px-3 py-1 rounded-full text-sm font-medium"
+                  >
+                    {strength}
                   </span>
                 ))}
               </div>
